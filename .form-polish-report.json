@@ -1,0 +1,22 @@
+{
+  "entities": {
+    "Zeltgruppen": {
+      "placeholders_set": 2,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten mit Name und Beschreibung, daher keine Berechnung oder Standardwerte."
+    },
+    "Anmeldungen": {
+      "placeholders_set": 9,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da die Anmeldung nur Kontaktdaten und eine Bestätigung ohne numerische Berechnung enthält, und keine Defaults, da alle Felder Freitext, Kontaktdaten oder eine bewusste Bestätigung sind."
+    },
+    "Kinder": {
+      "placeholders_set": 7,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da reine Stammdaten ohne numerische Felder oder Datumspaare."
+    }
+  }
+}

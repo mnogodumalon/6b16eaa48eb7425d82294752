@@ -1,0 +1,30 @@
+{
+  "pages": {
+    "en": {
+      "Alle Kinder sind Schwimmer — Allergien bei {0}.": "All children are swimmers — allergies for {0}.",
+      "Alle Kinder sind Schwimmer, keine Allergien gemeldet.": "All children are swimmers, no allergies reported.",
+      "Alle {0} anzeigen": "Show all {0}",
+      "Allergie": "Allergy",
+      "Erste Zeltgruppe anlegen": "Create first tent group",
+      "Es gibt noch keine Zeltgruppen — lege Füchse, Eulen, Biber und Dachse an, bevor die Anmeldung startet.": "There are no tent groups yet — create Foxes, Owls, Beavers and Badgers before registration starts.",
+      "Größe": "Size",
+      "Keine Kinder für diesen Filter.": "No children for this filter.",
+      "Kinder anmelden": "Register children",
+      "Kinder je Wunschgruppe": "Children per preferred group",
+      "Link zur Anmeldung": "Registration link",
+      "Mit Allergien / Medikamenten": "With allergies / medication",
+      "Nichtschwimmer": "Non-swimmer",
+      "Noch keine Anmeldungen — sobald Eltern den Link nutzen, erscheinen die Kinder hier.": "No registrations yet — as soon as parents use the link, the children will appear here.",
+      "Noch keine Kinder angemeldet.": "No children registered yet.",
+      "Noch keine Zeltgruppen angelegt.": "No tent groups created yet.",
+      "T-Shirt-Größen für die Bestellung": "T-shirt sizes for the order",
+      "Weniger anzeigen": "Show less",
+      "Wunschgruppe": "Preferred group",
+      "Zeltgruppe anlegen": "Create tent group",
+      "{0} Jahre": "{0} years",
+      "{0} ist Nichtschwimmer — bitte im Lager beachten.": "{0} is a non-swimmer — please note at camp.",
+      "{0} sind Nichtschwimmer — bitte im Lager beachten.": "{0} are non-swimmers — please note at camp."
+    }
+  },
+  "v": 1
+}

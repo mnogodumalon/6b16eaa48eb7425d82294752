@@ -1,0 +1,26 @@
+{
+  "ZeltgruppenDialog.tsx": {
+    "gruppenname": "z. B. Die Waldfüchse",
+    "gruppenbeschreibung": "Wer gehört zur Gruppe?"
+  },
+  "AnmeldungenDialog.tsx": {
+    "eltern_vorname": "z. B. Anna",
+    "eltern_nachname": "z. B. Müller",
+    "strasse": "z. B. Lindenstraße",
+    "hausnummer": "z. B. 12a",
+    "plz": "z. B. 80331",
+    "ort": "z. B. München",
+    "email": "z. B. anna@beispiel.de",
+    "notfall_name": "z. B. Peter Müller",
+    "notfall_beziehung": "z. B. Großvater, Tante"
+  },
+  "KinderDialog.tsx": {
+    "anmeldung": "Welche Anmeldung?",
+    "kind_vorname": "z. B. Mia",
+    "kind_nachname": "z. B. Schneider",
+    "geburtsdatum": "Wann wurde das Kind geboren?",
+    "tshirt_groesse": "z. B. 140, 152, M",
+    "allergien_medikamente": "Allergien, Medikamente, Hinweise",
+    "wunschgruppe": "Welche Zeltgruppe?"
+  }
+}
